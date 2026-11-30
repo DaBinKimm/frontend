@@ -26,12 +26,12 @@
       </div>
 
       <!-- 검색 -->
-       <div class="search">
+      <div class="search">
         <input type="text" id="searchInput" class="search__input" placeholder="검색어를 입력하세요" autocomplete="off">
-       </div>
+      </div>
 
-       <!-- 명언 -->
-      <div id="quote" class="quote"></div>      
+      <!-- 명언 -->
+      <div id="quote" class="quote"></div>
     </div>
     <!-- 북마크 -->
     <div id="bookmarkOpen" class="bookmark-open">
@@ -40,13 +40,32 @@
     <div id="bookmarkClose" class="bookmark-close">
       <button id="bookmarkCloseBtn" class="bookmark-close__btn">북마크 열기</button>
     </div>
-    <div id="bookmarkBar" class="bookmark-bar"></div>
+    <div id="bookmarkBar" class="bookmark-bar">
+      <button class="bookmark-item-add-btn">+ 북마크 추가</button>
+      <div id="bookmarkItemInputForm" class="bookmark-item-input-form">
+        <div class="bookmark-input">
+          <div class="new-bookmark-name">
+            <div class="label">이름</div>
+            <input type="text" id="newBookmarkNameInput">
+          </div>
+          <div class="new-bookmark-url">
+            <div class="label">주소</div>
+            <input type="text" id="newBookmarkUrlInput">
+          </div>
+        </div>
+        <div class="bookmark-item-input-btn">
+          <button id="cancelBtn" class="cancel-btn">취소</button>
+          <button id="addBtn" class="add-btn">추가</button>
+        </div>
+      </div>
+    </div>
   </div>
 
   <script src="js/clock.js"></script>
   <script src="js/search.js"></script>
   <script src="js/quote.js"></script>
   <script src="js/bookmark_toggle.js"></script>
+  <script src="js/bookmark.js"></script>
 </body>
 
 </html>
