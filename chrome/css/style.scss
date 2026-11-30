@@ -1,0 +1,142 @@
+:root {
+  --xlarge: 17rem;
+  --large: 2.8rem;
+  --medium: 1.8rem;
+  --small: 1.6rem;
+  --xsmall: 1.4rem;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: var(--small);
+  line-height: 1;
+}
+
+.main-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1535392432937-a27c36ec07b5?q=80&w=3087&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+.main-container {
+  position: fixed;
+  text-align: center;
+}
+
+.date {
+  color: #fff;
+  font-size: var(--large);
+}
+
+.time {
+  color: #fff;
+  font-size: var(--xlarge);
+  font-weight: 400;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+
+  &__input {
+    width: 60rem;
+    margin-top: 3rem;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    border-radius: 3rem;
+    border: 0 none;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    text-align: center;
+    font-size: var(--medium);
+
+    &::placeholder {
+      color: #d5d5d5;
+      font-size: var(--medium);
+    }
+  }
+}
+
+.quote {
+  font-size: var(--small);
+  position: fixed;
+  left: 50%;
+  bottom: 2rem;
+  transform: translateX(-50%);
+  max-width: 80rem;
+  padding: 0 1rem;
+  color: #fff;
+  text-align: center;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.bookmark-open {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  width: 24rem;
+  height: 2rem;
+  justify-content: flex-end;
+  padding: 1.5rem 3rem;
+  font-size: var(--xsmall);
+  background-color: rgba(0, 0, 0, 0.5);
+
+  &__btn {
+    padding: 0;
+    border: 0 none;
+    background-color: transparent;
+    color: #fff;
+    cursor: pointer;
+  }
+}
+
+.bookmark-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: none;
+  width: 24rem;
+  height: 2rem;
+  justify-content: flex-end;
+  padding: 1.5rem 3rem;
+  font-size: var(--xsmall);
+  // background-color: rgba(0, 0, 0, 0.5);  
+
+  &__btn {
+    padding: 0;
+    border: 0 none;
+    background-color: transparent;
+    color: #fff;
+    cursor: pointer;
+  }
+}
+
+.bookmark-bar {
+  position: absolute;
+  right: 0;
+  top: 5rem;
+  width: 24rem;
+  min-height: calc(100vh - 5rem - 3rem);
+  padding: 1.5rem 3rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}

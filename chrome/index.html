@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+
+  <title>크롬</title>
+</head>
+
+<body>
+  <div class="main-wrapper">
+    <div class="main-container">
+      <div class="today-info">
+        <!-- 날짜&요일 -->
+        <div id="date" class="date"></div>
+
+        <!-- 현재 시간 -->
+        <div id="time" class="time"></div>
+      </div>
+
+      <!-- 검색 -->
+       <div class="search">
+        <input type="text" id="searchInput" class="search__input" placeholder="검색어를 입력하세요" autocomplete="off">
+       </div>
+
+       <!-- 명언 -->
+      <div id="quote" class="quote"></div>      
+    </div>
+    <!-- 북마크 -->
+    <div id="bookmarkOpen" class="bookmark-open">
+      <button id="bookmarkOpenBtn" class="bookmark-open__btn">북마크 닫기</button>
+    </div>
+    <div id="bookmarkClose" class="bookmark-close">
+      <button id="bookmarkCloseBtn" class="bookmark-close__btn">북마크 열기</button>
+    </div>
+    <div id="bookmarkBar" class="bookmark-bar"></div>
+  </div>
+
+  <script src="js/clock.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/quote.js"></script>
+  <script src="js/bookmark_toggle.js"></script>
+</body>
+
+</html>

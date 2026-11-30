@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>async/await</title>
+</head>
+
+<body>
+  <script>
+    console.log("-------------------- promise --------------------");
+    const delay = (ms) => {
+      return new Promise((resolve) => {
+        setTimeout(() => {
+          resolve();
+        }, ms);
+      })
+    };
+
+    const start = () => {
+      delay(2000).then(() => {
+        console.log("대기");
+      });
+    }
+
+    start();
+
+    // console.log("-------------------- async --------------------");
+    // async 함수는 항상 Promise를 반환
+    const delay2 = (ms) => {
+      return new Promise((resolve) => {
+        setTimeout(() => {
+          resolve();
+        }, ms);
+      })
+    };
+
+    const start2 = async () => {
+      return "대기"
+
+      // return new Promise(resolve => {
+      //   resolve("대기");
+      // }) 와 동일
+    };
+
+
+    start2().then((res) => {
+      console.log(res);
+    });
+
+    console.log("-------------------- async + await --------------------");
+    // await 는 async 함수 내에서만 사용 가능
+    const delay3 = (ms) => {
+      return new Promise((resolve) => {
+        setTimeout(() => {
+          resolve();
+        }, ms);
+      })
+    };
+
+    const start3 = async () => {
+      try {
+        await delay3(4000); // await는 Promise가 완료될 때까지 대기
+        console.log("대기");
+      }      
+      catch (error) {
+        console.log(error);
+      }
+    };
+
+    start3();
+  </script>
+</body>
+
+</html>
