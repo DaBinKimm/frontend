@@ -5,9 +5,9 @@
   let bookmarkList = []; // 북마크 목록
 
   // 북마크 목록 가져오기
-  if (localStorage.getItem('bookmarkList')) {
+  if (localStorage.getItem('bookmarkList')) { // 북마크 목록이 있으면 가져오기
     bookmarkList = JSON.parse(localStorage.getItem('bookmarkList')); // 한번 추가한 북마크는 재접속 시 데이터가 유지되도록 저장
-  } else {
+  } else { // 북마크 목록이 없으면 빈 배열로 저장
     localStorage.setItem('bookmarkList', JSON.stringify(bookmarkList)); // 한번도 추가한 북마크가 없으면 빈 배열로 저장
   }
 
@@ -23,12 +23,12 @@
     let url = document.getElementById('newBookmarkUrlInput').value;
     let createAt = Date.now();
 
-    bookmarkList.push({
+    bookmarkList.push({ // 북마크 객체 추가
       name: name,
       url: url,
       createAt: createAt
     });
-    localStorage.setItem('bookmarkList', JSON.stringify(bookmarkList));
+    localStorage.setItem('bookmarkList', JSON.stringify(bookmarkList)); // 객체를 JSON문자열로 변환하여 로컬 스토리지에 저장
     document.getElementById('newBookmarkNameInput').value = '';
     document.getElementById('newBookmarkUrlInput').value = '';
 
