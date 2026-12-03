@@ -19,11 +19,12 @@
     setNowDate(month, date, week[day]);
   }
 
+  // 날짜 설정
   const setNowDate = (month, date, day) => {
     dateElement.textContent = `${month}월 ${date}일 ${day}`;
   }
 
-  getNowDate();
+  getNowDate(); // 
 
   // 시간 가져오기
   const getNowTime = () => {
@@ -35,6 +36,7 @@
     setNowTime(hour, minute);
   }
 
+  // 시간 설정
   const setNowTime = (hour, minute) => {
     timeElement.textContent = `${hour}:${minute}`;
   }

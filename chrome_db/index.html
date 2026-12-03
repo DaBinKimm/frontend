@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link
+  href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+  rel="stylesheet">
+  <title>크롬_DB</title>
+</head>
+<body>
+  <div class="main-wrapper">
+    <div class="main-container">
+
+      <!-- 오늘 날짜 & 시간 -->
+      <div class="today">        
+        <span id="todayDate" class="today__date">오늘 날짜</span>
+        <strong id="todayTime" class="today__time">오늘 시간</strong>        
+      </div>
+      
+      <!-- 검색 -->
+      <div class="search">
+        <label for="searchInput" class="search__label">검색어를 입력하세요</label>
+        <input type="text" id="searchInput" class="search__input" placeholder="검색어를 입력하세요" autocomplete="off">
+      </div>
+
+      <!-- 명언 -->
+      <div class="quote">
+        <p id="quoteText" class="quote__text">명언</p>
+      </div>
+
+      <!-- 북마크 열기/닫기 버튼 -->
+      <div class="toggle-btn-wrap">
+        <button id="toggleOnBtn" class="toggle-btn">북마크 열기</button>
+        <button id="toggleOffBtn" class="toggle-btn is-active">북마크 닫기</button>
+      </div>     
+
+      <!-- 북마크-->
+      <div class="bookmark">
+
+        <!-- 북마크 추가 버튼 -->
+        <button id="bookmarkAddBtn" class="bookmark__add-btn">+ 북마크 추가</button>
+
+        <!-- 북마크 추가 폼 -->
+        <div class="bookmark__form">
+          <div class="bookmark__form-row">
+            <label for="bookmarkName" class="bookmark__form-label">이름</label>
+            <input type="text" id="bookmarkName" class="bookmark__form-input" placeholder="이름" autocomplete="off">
+          </div>
+          <div class="bookmark__form-row">
+            <label for="bookmarkUrl" class="bookmark__form-label">주소</label>
+            <input type="text" id="bookmarkUrl" class="bookmark__form-input" placeholder="주소" autocomplete="off">
+          </div>
+          <div class="bookmark__form-btns">
+            <button id="bookmarkFormCancelBtn" class="bookmark__form-btn">취소</button>
+            <button id="bookmarkFormAddBtn" class="bookmark__form-btn">추가</button>
+          </div>
+        </div>
+
+        <!-- 북마크 목록 -->
+        <ul class="bookmark__list">
+          <!-- <li class="bookmark__list-item">
+            <a href="#" id="bookmarkLink" class="bookmark__list-link">
+              <span id="bookmarIcon" class="bookmark__list-icon">북마크 아이콘</span>
+              <strong id="bookmarkName" class="bookmark__list-name">북마크 이름</strong>
+            </a>
+            <button id="bookmarkDeleteBtn" class="bookmark__list-del-btn">삭제</button>
+          </li>
+
+          <li class="bookmark__list-item">
+            <a href="#" id="bookmarkLink" class="bookmark__list-link">
+              <span id="bookmarIcon" class="bookmark__list-icon">북마크 아이콘</span>
+              <strong id="bookmarkName" class="bookmark__list-name">북마크 이름</strong>
+            </a>
+            <button id="bookmarkDeleteBtn" class="bookmark__list-del-btn">삭제</button>
+          </li> -->
+        </ul>
+      </div>
+    </div>
+  </div>
+  <script src="js/clock.js"></script>
+  <script src="js/quote.js"></script>
+</body>
+</html>

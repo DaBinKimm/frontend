@@ -11,7 +11,7 @@
     bookmarkClose.style.display = "flex";
 
   } else {
-    bookmarkBar.style.display = "block";
+    bookmarkBar.style.display = "flex";
     bookmarkOpen.style.display = "flex";
     bookmarkClose.style.display = "none";
   }
@@ -21,7 +21,7 @@
 
     if (isBookmarBarOpen === "close") {
       localStorage.setItem("isBookmarBarOpen", "open");
-      bookmarkBar.style.display = "block";
+      bookmarkBar.style.display = "flex";
       bookmarkOpen.style.display = "flex";
       bookmarkClose.style.display = "none";
       return;
